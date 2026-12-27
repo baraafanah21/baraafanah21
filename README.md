@@ -37,7 +37,7 @@ I'm a **Computer Engineering student at An-Najah National University** focused o
 | **Security**     | Authentication · Authorization · API Security             |
 | **Systems**      | Operating Systems · Networking · Containerization         |
 | **Hardware**     | Digital Design · Computer Architecture · Microcontrollers |
-| **AI**           | AI Agents · RAG · LLM-based Applications                  |
+| **AI**           | AI Agents · RAG · LLM-based APPs · Software Factorie      |
 | **Documentation**| Technical Writing · LaTeX                                 |
 
 ---
